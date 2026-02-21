@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Inter', sans-serif;
+  --font-display: 'Playfair Display', serif;
+  --color-primary: #7c3aed;
+  --color-primary-dark: #6d28d9;
+  --color-primary-light: #a78bfa;
+  --color-accent: #f59e0b;
+  --color-surface: #1e1b2e;
+  --color-surface-light: #2d2a3e;
+  --color-surface-lighter: #3d3a4e;
+}
+
+body {
+  @apply bg-surface text-white font-sans min-h-screen;
+}
+
+a {
+  @apply text-primary-light hover:text-primary transition-colors;
+}
